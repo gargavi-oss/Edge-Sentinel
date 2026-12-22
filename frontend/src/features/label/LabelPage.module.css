@@ -1,0 +1,25 @@
+.form {
+  display: grid;
+  grid-template-columns: repeat(4, minmax(0, 1fr)) auto;
+  align-items: end;
+  gap: var(--space-4);
+}
+
+.feedback {
+  display: grid;
+  gap: var(--space-3);
+}
+
+.feedback > :not(:empty) {
+  margin-top: var(--space-4);
+}
+
+.picker {
+  max-width: 520px;
+}
+
+@media (max-width: 900px) {
+  .form {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+  }
+}

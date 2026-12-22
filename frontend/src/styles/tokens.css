@@ -1,0 +1,36 @@
+:root {
+  color-scheme: light;
+
+  --ground: #e4ebeb;
+  --surface: #ffffff;
+  --sunken: #f1f5f5;
+  --ink: #0e2129;
+  --ink-soft: #4a5f67;
+  --line: #c6d2d4;
+  --petrol: #0b4552;
+  --petrol-soft: #d5e5e7;
+
+  --state-normal: #1a7048;
+  --state-watch: #f4b425;
+  --state-alarm: #bd2a1b;
+  --state-idle: #50636b;
+
+  /* Fixed per axis everywhere. Checked for colour-vision deficiency. */
+  --axis-x: #2a78d6;
+  --axis-y: #e0602a;
+  --axis-z: #17a06f;
+
+  --space-1: 4px;
+  --space-2: 8px;
+  --space-3: 12px;
+  --space-4: 16px;
+  --space-5: 24px;
+  --space-6: 40px;
+
+  --text-small: 0.8125rem;
+  --text-body: 0.9375rem;
+  --text-lead: 1.125rem;
+  --text-title: 1.75rem;
+
+  --font: "Archivo Variable", "Helvetica Neue", Arial, sans-serif;
+}

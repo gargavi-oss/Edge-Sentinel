@@ -1,0 +1,20 @@
+.block {
+  display: grid;
+  gap: var(--space-3);
+}
+
+.command {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: var(--space-3);
+}
+
+.command code {
+  flex: 1 1 320px;
+  min-width: 0;
+  padding: var(--space-3) var(--space-4);
+  background: var(--sunken);
+  overflow-wrap: anywhere;
+  user-select: all;
+}

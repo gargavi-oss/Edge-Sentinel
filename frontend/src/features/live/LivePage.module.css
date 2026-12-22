@@ -1,0 +1,21 @@
+.charts {
+  display: grid;
+  gap: var(--space-5);
+  min-width: 0;
+}
+
+.charts[data-stale="true"] {
+  opacity: 0.45;
+}
+
+.trends {
+  display: grid;
+  grid-template-columns: minmax(0, 2fr) minmax(0, 1fr);
+  gap: var(--space-5);
+}
+
+@media (max-width: 1000px) {
+  .trends {
+    grid-template-columns: minmax(0, 1fr);
+  }
+}

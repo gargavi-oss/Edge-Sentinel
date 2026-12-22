@@ -1,0 +1,60 @@
+# --- AI assistants: skills, agents, hooks and local settings ---
+.claude/
+.github/
+.agents/
+.codex/
+.cursor/
+.gemini/
+.impeccable/
+CLAUDE.local.md
+# Only these parts of .github; .github/workflows/ is our CI and must be committed
+.github/agents/
+.github/hooks/
+.github/skills/
+.github/modernize/
+
+# --- Python ---
+.venv/
+venv/
+__pycache__/
+*.py[cod]
+*.egg-info/
+build/
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+.coverage
+htmlcov/
+.ipynb_checkpoints/
+
+# --- Node and frontend build ---
+node_modules/
+frontend/dist/
+*.tsbuildinfo
+npm-debug.log*
+
+# --- Secrets and local settings (.env.example is committed) ---
+.env
+.env.*
+!.env.example
+
+# --- Recordings and models: shared drive only (handbook 6.4) ---
+/data/
+/artifacts/
+backend/data/
+backend/artifacts/
+*.db
+*.db-shm
+*.db-wal
+*.bin
+*.joblib
+
+# --- Editors and operating systems ---
+.vscode/
+.idea/
+*.swp
+.DS_Store
+Thumbs.db
+
+# --- Logs ---
+*.log

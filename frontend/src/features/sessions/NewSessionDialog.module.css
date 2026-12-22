@@ -1,0 +1,50 @@
+.dialog {
+  width: min(680px, calc(100vw - 32px));
+  max-height: calc(100vh - 32px);
+  padding: var(--space-5);
+  border: 0;
+  border-top: 4px solid var(--petrol);
+  color: inherit;
+}
+
+.dialog::backdrop {
+  background: rgb(14 33 41 / 55%);
+}
+
+.form {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: var(--space-4);
+  margin-top: var(--space-4);
+}
+
+.wide {
+  grid-column: 1 / -1;
+}
+
+.form details {
+  grid-column: 1 / -1;
+}
+
+.form summary {
+  font-weight: 560;
+  cursor: pointer;
+}
+
+.more {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: var(--space-4);
+  margin-top: var(--space-4);
+}
+
+.record {
+  margin: var(--space-4) 0;
+}
+
+@media (max-width: 560px) {
+  .form,
+  .more {
+    grid-template-columns: minmax(0, 1fr);
+  }
+}

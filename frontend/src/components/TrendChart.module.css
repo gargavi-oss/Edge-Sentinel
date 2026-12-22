@@ -1,0 +1,34 @@
+.legend {
+  display: flex;
+  flex-wrap: wrap;
+  gap: var(--space-1) var(--space-5);
+  min-height: 1.5em;
+  margin-bottom: var(--space-2);
+  font-size: var(--text-small);
+}
+
+.key {
+  display: inline-flex;
+  align-items: center;
+  gap: 6px;
+  color: var(--ink-soft);
+}
+
+.key strong {
+  color: var(--ink);
+}
+
+.key i {
+  width: 16px;
+  height: 3px;
+}
+
+.plot {
+  position: relative;
+  width: 100%;
+}
+
+.plot :global(.u-select) {
+  background: rgb(11 69 82 / 16%);
+  border-inline: 2px solid var(--petrol);
+}
